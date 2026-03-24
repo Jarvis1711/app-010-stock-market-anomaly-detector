@@ -1,0 +1,14 @@
+GET / response (example):
+{
+  "app_name": "Stock Market Anomaly Detector",
+  "app_number": 10,
+  "summary": "Alerts users when a specific stock moves outside its 30-day volatility range.",
+  "status": "running"
+}
+
+POST /poc response (example):
+{
+  "message": "Proof-of-concept endpoint reached",
+  "app_name": "Stock Market Anomaly Detector",
+  "received": {"hello": "world"}
+}
